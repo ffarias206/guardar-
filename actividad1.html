@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Actividad 1 — Literatura del Barroco</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&family=Cormorant+Garamond:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css"/>
+<style>
+  :root{
+    --bg:#3b2728; --bg2:#2a1b1d;
+    --card:#9f7c5d; --text:#f3e4b4; --lead:#bfae8c;
+    --ink:#2b1f16; --accent:#d4a373; --accent-strong:#c48a4f;
+    --stroke:#f1e2b8; --gold:#d9b26e; --gold-deep:#b78a41;
+    --shadow:0 20px 40px rgba(0,0,0,.35);
+  }
+  *{box-sizing:border-box}
+  html,body{height:100%}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0; font-family:"Cormorant Garamond",serif; color:var(--text);
+    background:
+      radial-gradient(1200px 800px at 10% 10%, rgba(212,163,115,.07), transparent 60%),
+      radial-gradient(1000px 700px at 90% 20%, rgba(212,163,115,.06), transparent 60%),
+      linear-gradient(180deg, var(--bg), var(--bg2));
+    line-height:1.55;
+    scroll-snap-type: y mandatory;
+    overscroll-behavior: contain;
+  }
+
+  .section{min-height:100vh; display:flex; align-items:center; padding:42px 20px; scroll-snap-align:start;}
+  .wrap{max-width:1100px; margin:0 auto; width:100%}
+
+  .page-title{
+    text-align:center; margin:0 0 14px;
+    font-family:"Cinzel Decorative",serif;
+    font-size:clamp(30px,5.6vw,58px); color:var(--accent);
+    text-shadow:0 2px 0 rgba(0,0,0,.35);
+  }
+  .lead{max-width:900px; margin:0 auto 16px; text-align:center; color:var(--lead); font-size:clamp(16px,1.6vw,19px)}
+
+  .card{background:var(--card); border:2px solid var(--stroke); border-radius:20px; padding:clamp(18px,2.5vw,26px); box-shadow:0 10px 30px rgba(0,0,0,.25); color:var(--ink)}
+  .card h2{font-family:"Cinzel Decorative",serif; margin:0 0 12px; color:#2e2017; font-size:clamp(22px,3vw,34px); text-align:center}
+
+  .text-area{min-height:160px;border:2px dashed rgba(58,42,31,.35);background:#f8efd7;border-radius:12px;padding:16px;color:#2e231a;line-height:1.6}
+  .embed-box{aspect-ratio:16/9; width:100%; border:2px dashed rgba(58,42,31,.35); border-radius:12px; display:grid; place-items:center; background:#f6ecd1; color:#3a2a1f; overflow:hidden}
+
+  .actions{display:flex; justify-content:center; gap:12px; margin-top:14px}
+  .btn{appearance:none; border:1px solid var(--accent-strong); background:linear-gradient(180deg,var(--accent),var(--accent-strong)); color:#1a130c; padding:10px 16px; border-radius:12px; font-weight:700; text-decoration:none; box-shadow:0 6px 18px rgba(212,163,115,.25)}
+
+  .hint{position:fixed; right:12px; bottom:12px; z-index:40; font-size:13px; color:#1d140c; background:linear-gradient(180deg,var(--gold),var(--gold-deep)); border:1px solid var(--gold-deep); padding:6px 10px; border-radius:10px; box-shadow:0 8px 16px rgba(0,0,0,.25)}
+
+  @media print{ .hint{display:none} .card{box-shadow:none; border-color:#ccc; background:#fff} body{background:#fff; color:#000} }
+
+/* Canva compacto */
+.embed-box.compact{
+  aspect-ratio: auto;   /* anula 16:9 */
+  height: 120px;        /* alto reducido */
+  padding: 0;           /* sin relleno extra */
+}
+
+
+</style>
+
+
+</head>
+<body>
+
+  <!-- 1) Intro -->
+  <section class="section" data-step="intro">
+    <div class="wrap" data-aos="fade-up">
+      <h1 class="page-title">ACTIVIDAD 1</h1>
+      <p class="lead"></p>
+
+      <article class="card">
+        <h2>Introducción</h2>
+        <div class="text-area"><p>En esta actividad analizaremos recursos propios del Barroco como la aliteración, hipérbaton, antítesis y otros a partir de “Hombres necios que acusáis” de Sor Juana. Identificaremos cada figura, daremos su definición general y explicaremos, de forma breve, cómo potencia el sentido y la musicalidad del poema.</p></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 2) Cuadro de recursos literarios (AHORA ANTES DEL CANVA) -->
+<!-- 2) Cuadro de recursos literarios (Definiciones generales) -->
+<section class="section" data-step="cuadro">
+  <div class="wrap" data-aos="fade-up">
+    <article class="card">
+      <h2>Recursos literarios — Definiciones generales</h2>
+
+      <style>
+        /* Estilos del cuadro (scoped a esta tabla) */
+        .lit-table-wrapper{margin-top:10px}
+        .lit-table{
+          width:100%; border-collapse:separate; border-spacing:0;
+          background:#f8efd7; color:#2b1f16;
+          border:2px solid var(--stroke); border-radius:14px;
+          overflow:hidden; box-shadow:0 6px 18px rgba(0,0,0,.08);
+        }
+        .lit-table th, .lit-table td{
+          padding:14px 16px; vertical-align:top; line-height:1.5;
+          border-bottom:1px solid rgba(58,42,31,.12);
+        }
+        .lit-table th{
+          background:linear-gradient(180deg,#f0e4c6,#e7d9b3);
+          font-family:"Cinzel Decorative", serif; font-size:1.05rem; color:#2e2017;
+          text-align:left;
+        }
+        .lit-table tr:last-child td{ border-bottom:none; }
+        .lit-table tbody tr:hover{ background:#efe2c2; }
+
+        .badge{
+          display:inline-block; padding:2px 8px; border:1px solid #b78a41;
+          background:linear-gradient(180deg,#d9b26e,#b78a41); color:#1d140c;
+          border-radius:999px; font-weight:700; font-size:.85rem;
+        }
+
+        @media (max-width:720px){
+          .lit-table thead{ display:none; }
+          .lit-table, .lit-table tbody, .lit-table tr, .lit-table td{ display:block; width:100%; }
+          .lit-table tr{ border-bottom:2px solid rgba(58,42,31,.12); }
+          .lit-table td{ border:none !important; padding:10px 14px; }
+          .lit-table td::before{
+            content:attr(data-label);
+            display:block; font-family:"Cinzel Decorative", serif; color:#4a351e; margin-bottom:4px;
+          }
+        }
+        
+      </style>
+
+      <div class="lit-table-wrapper">
+        <table class="lit-table" role="table" aria-label="Cuadro de recursos literarios">
+          <thead>
+            <tr>
+              <th scope="col">Recurso literario</th>
+              <th scope="col">Definición general</th>
+              <th scope="col">Ejemplo clásico</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td data-label="Recurso"><span class="badge">Aliteración</span></td>
+              <td data-label="Definición">Repetición de sonidos iguales o semejantes para dar musicalidad, ritmo o énfasis.</td>
+              <td data-label="Ejemplo">“En el silencio solo se escuchaba el <em>susurro</em> de las abejas…”</td>
+            </tr>
+            <tr>
+              <td data-label="Recurso"><span class="badge">Hipérbaton</span></td>
+              <td data-label="Definición">Alteración del orden lógico de las palabras para destacar un término o lograr efecto estético.</td>
+              <td data-label="Ejemplo">“Del salón en el ángulo oscuro…”</td>
+            </tr>
+            <tr>
+              <td data-label="Recurso"><span class="badge">Metáfora</span></td>
+              <td data-label="Definición">Identificación entre dos realidades con rasgo común, sustituyendo una por otra para crear imagen poética.</td>
+              <td data-label="Ejemplo">“Las <em>perlas</em> de tu boca” (por los dientes).</td>
+            </tr>
+            <tr>
+              <td data-label="Recurso"><span class="badge">Antítesis</span></td>
+              <td data-label="Definición">Contraposición de ideas o palabras opuestas para remarcar un contraste.</td>
+              <td data-label="Ejemplo">“Es tan <strong>corto</strong> el amor y tan <strong>largo</strong> el olvido.”</td>
+            </tr>
+            <tr>
+              <td data-label="Recurso"><span class="badge">Ironía</span></td>
+              <td data-label="Definición">Decir lo contrario de lo que se quiere expresar para criticar, enfatizar o generar humor.</td>
+              <td data-label="Ejemplo">“¡Qué puntual!” (a quien llega tarde).</td>
+            </tr>
+            <tr>
+              <td data-label="Recurso"><span class="badge">Hipérbole</span></td>
+              <td data-label="Definición">Exageración deliberada de la realidad para intensificar una idea o emoción.</td>
+              <td data-label="Ejemplo">“Te llamé <strong>mil veces</strong>.”</td>
+            </tr>
+            <tr>
+              <td data-label="Recurso"><span class="badge">Pregunta retórica + Retruécano</span></td>
+              <td data-label="Definición">
+                <strong>Pregunta retórica:</strong> interrogación que busca reflexión, no respuesta. <br>
+                <strong>Retruécano:</strong> inversión del orden de palabras para expresar un contraste ingenioso.
+              </td>
+              <td data-label="Ejemplo">“No es lo mismo <em>vivir para comer</em> que <em>comer para vivir</em>.”</td>
+            </tr>
+          <tr>
+             <td data-label="Recurso"><span class="badge">Redondilla</span></td>
+               <td data-label="Definición">
+                    Estrofa de cuatro versos octosílabos con rima consonante <strong>ABBA</strong>.
+                    Muy usada en el Barroco por su musicalidad y agilidad argumentativa.
+                </td>
+               <td data-label="Ejemplo">
+                    Sor Juana, <em>“Hombres necios que acusáis”</em> (redondillas, rima ABBA).
+               </td>
+            </tr>
+
+<tr>
+  <td data-label="Recurso"><span class="badge">Soneto</span></td>
+  <td data-label="Definición">
+    Poema de 14 versos endecasílabos: <strong>dos cuartetos</strong> y <strong>dos tercetos</strong>, rima
+    consonante (p. ej., <strong>ABBA ABBA CDC DCD</strong>). Propicio para temas amorosos,
+    filosóficos y descriptivos.
+  </td>
+  <td data-label="Ejemplo">
+    Góngora, <em>“Mientras por competir con tu cabello”</em> (soneto).
+  </td>
+</tr>
+
+          </tbody>
+        </table>
+      </div>
+
+      <div class="actions" style="margin-top:16px">
+        <a class="btn" href="#presentacion">Ir al canva</a>
+      </div>
+    </article>
+  </div>
+</section>
+
+
+  <!-- 3) Presentación -->
+  <section class="section" data-step="presentacion" id="presentacion">
+    <div class="wrap" data-aos="fade-up">
+      <article class="card">
+        <h2>Canva</h2>
+        <div class="embed-box compact">
+  <a
+    class="btn"
+    href="https://www.canva.com/design/DAG2EAttQ88/tBem4F1ZiZM6CaqeEi4Lpw/edit?utm_content=DAG2EAttQ88&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton"
+    target="_blank" rel="noopener noreferrer"
+    aria-label="Abrir Actividad en Canva"
+  >
+    Abrir Actividad
+  </a>
+</div>
+
+
+        <div class="actions"><a class="btn" href="index.html#actividades">← Volver a Actividades</a></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 4) Bloque final -->
+  <section class="section" data-step="final" id="final">
+    <div class="wrap" data-aos="fade-up">
+      <article class="card">
+        <h2>Escrito</h2>
+        <div class="text-area"><p>(Espacio para tu escrito final ~300 palabras o notas/citas con evidencias.)</p></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 5) Botones de salida -->
+  <section class="section" data-step="salida">
+    <div class="wrap" data-aos="zoom-in">
+      <article class="card" style="text-align:center">
+        <h2>¿Qué querés hacer ahora?</h2>
+        <div class="actions">
+          <a class="btn" href="actividad2.html" aria-label="Ir a la Actividad 2">Ir a la Actividad 2 →</a>
+          <a class="btn" href="index.html#inicio" aria-label="Volver al inicio">Volver al inicio</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <div class="hint" aria-hidden="true">Usá ↑ / ↓ para cambiar de sección</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+<script>
+  const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(!prefersReduced){ AOS.init({ once:true, duration:700, easing:'ease-out-cubic' }); }
+
+  const sections = Array.from(document.querySelectorAll('.section'));
+  let isJumping = false;
+  const idx = () => {
+    const y = window.scrollY + window.innerHeight/2;
+    let i = 0; sections.forEach((s,ix)=>{ if(s.offsetTop <= y) i = ix; }); return i;
+  };
+  const jumpTo = (i)=>{
+    if(i<0 || i>=sections.length) return;
+    isJumping = true;
+    sections[i].scrollIntoView({behavior:'smooth', block:'start'});
+    setTimeout(()=>{ isJumping = false; }, 700);
+  };
+  window.addEventListener('keydown', (e)=>{
+    const t = document.activeElement;
+    const typing = t && (t.tagName==='TEXTAREA'||t.tagName==='INPUT'||t.isContentEditable);
+    if(typing) return;
+    if(['ArrowDown','PageDown'].includes(e.key)){ e.preventDefault(); if(!isJumping) jumpTo(idx()+1); }
+    else if(['ArrowUp','PageUp'].includes(e.key)){ e.preventDefault(); if(!isJumping) jumpTo(idx()-1); }
+  }, {passive:false});
+</script>
+</body>
+</html>
